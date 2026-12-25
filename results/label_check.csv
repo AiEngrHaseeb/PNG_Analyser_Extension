@@ -1,0 +1,98 @@
+submission_id,label_original,label_model,os_group,brand,cluster,cluster_size,cluster_os,os_check,brand_check
+1776324631286,else,Schenker,linux,schenker,6,11,android,suspicious,cannot_tell
+1776688319539,custom_pc,none,linux,custom_pc,6,11,android,suspicious,cannot_tell
+1776691789397,lenovo,ThinkPad,linux,lenovo,6,11,android,suspicious,cannot_tell
+1779103828291,lenovo,T 460,linux,lenovo,6,11,android,suspicious,cannot_tell
+1780237755669,custom_pc,-,linux,custom_pc,3,1,linux,cannot_tell,cannot_tell
+1781083636694,else,Redmi a1,android,xiaomi,6,11,android,consistent,cannot_tell
+1781083689145,apple,iPhone 15pro,apple_os,apple,7,7,apple_os,consistent,consistent
+1781083715924,lenovo,Thinkpad P16,windows,lenovo,0,12,windows,consistent,cannot_tell
+1781083727527,lenovo,Thinkpag T14 Gen6,windows,lenovo,1,42,windows,consistent,cannot_tell
+1781083779853,apple,MacBook Air M3,apple_os,apple,5,9,apple_os,consistent,consistent
+1781083830409,else,Asus m15,windows,asus,1,42,windows,consistent,cannot_tell
+1781083911927,else,HUAWEI MateBook 14 Core Ultra 5 125H,windows,huawei,1,42,windows,consistent,cannot_tell
+1781083998833,apple,iPad 9th Generation,apple_os,apple,7,7,apple_os,consistent,consistent
+1781084054792,apple,iPhone 16 Pro,apple_os,apple,2,11,apple_os,consistent,consistent
+1781084095463,apple,MacBook Air M4,apple_os,apple,5,9,apple_os,consistent,consistent
+1781084129214,else,Asus ROG ZEPHYRUS (ryzen 9),windows,asus,1,42,windows,consistent,cannot_tell
+1781084160500,else,MSI Sword 15 A12V,windows,msi,1,42,windows,consistent,cannot_tell
+1781084219159,apple,iPhone 13,apple_os,apple,2,11,apple_os,consistent,consistent
+1781084263470,hp,HP Laptop 17-cp1xxx,windows,hp,1,42,windows,consistent,cannot_tell
+1781084373075,apple,iPhone 14,apple_os,apple,4,2,apple_os,cannot_tell,cannot_tell
+1781084530465,lenovo,Think Pad,windows,lenovo,0,12,windows,consistent,cannot_tell
+1781084698069,apple,iPad 11Pro,apple_os,apple,2,11,apple_os,consistent,consistent
+1781085233692,dell,Inspiron 15 3250,windows,dell,1,42,windows,consistent,cannot_tell
+1781085275179,else,MSI PX60 2QD,windows,msi,0,12,windows,consistent,cannot_tell
+1781085326262,else,Motorola moto g200,android,motorola,6,11,android,consistent,cannot_tell
+1781085407676,else,Asus TUF F15 ,windows,asus,1,42,windows,consistent,cannot_tell
+1781085443577,else,"Microsoft Surface Pro, 11th Edition",windows,microsoft,1,42,windows,consistent,cannot_tell
+1781085564876,apple,Ipad Air M3,apple_os,apple,9,1,apple_os,cannot_tell,cannot_tell
+1781085872054,hp,HP Z book,windows,hp,0,12,windows,consistent,cannot_tell
+1781086373495,dell,Precision 7550,windows,dell,0,12,windows,consistent,cannot_tell
+1781086741298,lenovo,Lenovo-T15G,windows,lenovo,1,42,windows,consistent,cannot_tell
+1781086798537,lenovo,ThinkPad P14s,windows,lenovo,1,42,windows,consistent,cannot_tell
+1781087078440,dell,Dell Inspiron 7506 2n1,windows,dell,1,42,windows,consistent,cannot_tell
+1781087273029,hp,HP laptop 15,windows,hp,1,42,windows,consistent,cannot_tell
+1781087318778,custom_pc,self-built,windows,custom_pc,1,42,windows,consistent,cannot_tell
+1781087870891,lenovo,Think Pad T14,windows,lenovo,4,2,apple_os,cannot_tell,cannot_tell
+1781088144255,apple,MacBook Pro,apple_os,apple,5,9,apple_os,consistent,consistent
+1781089738647,custom_pc,Custom PC,windows,custom_pc,1,42,windows,consistent,cannot_tell
+1781090236089,apple,IPad8,apple_os,apple,7,7,apple_os,consistent,consistent
+1781090579662,lenovo,ThinkPad,windows,lenovo,1,42,windows,consistent,cannot_tell
+1781092172540,samsung,Galaxy Book 5 Pro 360,windows,samsung,1,42,windows,consistent,cannot_tell
+1781093440545,samsung,Galaxy S 22 plus,android,samsung,8,1,android,cannot_tell,cannot_tell
+1781094259979,apple,iPhone 13,apple_os,apple,2,11,apple_os,consistent,consistent
+1781094964983,apple,M1,apple_os,apple,5,9,apple_os,consistent,consistent
+1781095081265,apple,M1,apple_os,apple,5,9,apple_os,consistent,consistent
+1781095823939,apple,iPhone 13,apple_os,apple,2,11,apple_os,consistent,consistent
+1781095922644,lenovo,V15 Gen 3 IAP,windows,lenovo,0,12,windows,consistent,cannot_tell
+1781096348737,else,MSI Summit E16 Flip A13VFT,windows,msi,0,12,windows,consistent,cannot_tell
+1781097260574,lenovo,Yoga Duet 7,windows,lenovo,1,42,windows,consistent,cannot_tell
+1781098085573,hp,Pavilion 14,windows,hp,1,42,windows,consistent,cannot_tell
+1781098115520,dell,Precision 5540,windows,dell,1,42,windows,consistent,cannot_tell
+1781098449286,else,Microsoft Surface Pro 7,windows,microsoft,1,42,windows,consistent,cannot_tell
+1781098740873,else,AOC,windows,unknown,1,42,windows,consistent,cannot_tell
+1781099632496,apple,Macbook air 5,apple_os,apple,5,9,apple_os,consistent,consistent
+1781107915791,apple,iPhone 15,apple_os,apple,2,11,apple_os,consistent,consistent
+1781109197789,lenovo,Ideapad GamingPad 3,windows,lenovo,1,42,windows,consistent,cannot_tell
+1781109242754,lenovo,Ideapad GamingPad 3,windows,lenovo,1,42,windows,consistent,cannot_tell
+1781111003998,else,Microsoft Surface Pro 8,windows,microsoft,0,12,windows,consistent,cannot_tell
+1781111212738,apple,Iphone14 ,apple_os,apple,7,7,apple_os,consistent,consistent
+1781119916554,apple,12 mini,apple_os,apple,2,11,apple_os,consistent,consistent
+1781120670791,lenovo,LOQ 17IRX10,windows,lenovo,1,42,windows,consistent,cannot_tell
+1781121146475,samsung,Galaxy S10,android,samsung,6,11,android,consistent,cannot_tell
+1781124609026,hp,Pavilion Laptop 15-eg2xxx,linux,hp,6,11,android,suspicious,cannot_tell
+1781126747808,custom_pc,N/a,windows,custom_pc,0,12,windows,consistent,cannot_tell
+1781128443023,apple,iPhone 16,apple_os,apple,7,7,apple_os,consistent,consistent
+1781136011519,apple,iPad Air 2022,apple_os,apple,2,11,apple_os,consistent,consistent
+1781148641841,dell,Dell G15 ,windows,dell,1,42,windows,consistent,cannot_tell
+1781160592899,custom_pc,-,windows,custom_pc,1,42,windows,consistent,cannot_tell
+1781160854493,hp,ZBook 17 G3,windows,hp,1,42,windows,consistent,cannot_tell
+1781162331566,lenovo,Motorola edge 40 pro,android,motorola,6,11,android,consistent,cannot_tell
+1781163073030,else,ThinkPad,windows,lenovo,1,42,windows,consistent,cannot_tell
+1781165388413,apple,iPad Pro ,apple_os,apple,2,11,apple_os,consistent,consistent
+1781165859401,lenovo,Yoga Slim 7 Ultra,windows,lenovo,1,42,windows,consistent,cannot_tell
+1781166116525,apple,MacBook Air M4,apple_os,apple,5,9,apple_os,consistent,consistent
+1781178122791,dell,Inspiron 3515,windows,dell,1,42,windows,consistent,cannot_tell
+1781178172612,dell,Inspiron 3515,windows,dell,1,42,windows,consistent,cannot_tell
+1781189595365,google,Pixel 9,android,google,6,11,android,consistent,cannot_tell
+1781194352495,dell,Inspiron 15 3511,windows,dell,1,42,windows,consistent,cannot_tell
+1781201218394,lenovo,Yoga 7i,windows,lenovo,0,12,windows,consistent,cannot_tell
+1781246895637,apple,m3,apple_os,apple,5,9,apple_os,consistent,consistent
+1781250475331,apple,iPad Pro 11 M4,apple_os,apple,2,11,apple_os,consistent,consistent
+1781250600697,lenovo,Lenovo Idea Tab,android,lenovo,6,11,android,consistent,cannot_tell
+1781255792626,custom_pc,MiFCOM Case,windows,custom_pc,0,12,windows,consistent,cannot_tell
+1781257140320,apple,MacBook Pro,apple_os,apple,5,9,apple_os,consistent,consistent
+1781263686883,else,ROG Zephyrus M16 (mit Linux),linux,asus,7,7,apple_os,suspicious,suspicious
+1781348222516,hp,Probook 460 G11,windows,hp,1,42,windows,consistent,cannot_tell
+1781427381980,else,Windows Surface Book 3,windows,microsoft,1,42,windows,consistent,cannot_tell
+1781432937468,lenovo,Legion 5,windows,lenovo,1,42,windows,consistent,cannot_tell
+1781456780319,else,ASUS VivoBook,windows,asus,1,42,windows,consistent,cannot_tell
+1781456949409,else,ASUS VivoBook,windows,asus,1,42,windows,consistent,cannot_tell
+1781524238320,lenovo,ThinkPad E14,linux,lenovo,7,7,apple_os,suspicious,suspicious
+1781529265573,lenovo,Thinkpad L15 Gen 4,windows,lenovo,1,42,windows,consistent,cannot_tell
+1781533856250,else,Prestige 14 Flip AI+ D3MTG-030,windows,msi,1,42,windows,consistent,cannot_tell
+1781610253546,apple,"IPad Pro, 3. Gen",apple_os,apple,2,11,apple_os,consistent,consistent
+1781628392759,lenovo,"Ideapad Flex 5 (14"",7)",windows,lenovo,1,42,windows,consistent,cannot_tell
+1782048751801,lenovo,PQCN13WW,windows,lenovo,1,42,windows,consistent,cannot_tell
+1782736650400,lenovo,83FS,windows,lenovo,0,12,windows,consistent,cannot_tell
