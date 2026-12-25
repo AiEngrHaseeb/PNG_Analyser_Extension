@@ -1,15 +1,32 @@
-# Label Validation by Clustering
+# PNG Source Attribution: Extension Work
 
-First step of our extension of Eshani Sharma's bachelor thesis on PNG screenshot
-source attribution (OVGU Magdeburg). Before training new models, we check whether
-the existing device labels can be trusted.
+Our extension of Eshani Sharma's bachelor thesis on PNG screenshot source attribution
+(OVGU Magdeburg). Everything is in this one folder, one script per step.
 
-## 1. Problem
+| Step | Question | Run | Results |
+|---|---|---|---|
+| 1. Label validation | Can we trust the device labels? | `python main.py` | [RESULTS.md](RESULTS.md) |
+| 2. Pillar test | Which added features help which target? | `python pillar_test.py` | [PILLAR_RESULTS.md](PILLAR_RESULTS.md) |
+
+## Setup
+
+Tested with Python 3.13.
+
+```
+pip install -r requirements.txt
+```
+
+Keep this repository private: the data contains device and browser details of the survey
+participants.
+
+## Step 1: Label validation
+
+### Problem
 
 Participants reported the manufacturer labels themselves, and nobody verified them.
 Of the 97 submissions, 20 were labeled only `else`.
 
-## 2. Preprocessing
+### Preprocessing
 
 - Keep one full screenshot per submission: 97 rows.
 - Read the brand from the reported model name, e.g. "Asus TUF F15" becomes `asus`.
@@ -19,7 +36,7 @@ Of the 97 submissions, 20 were labeled only `else`.
 - Scale the 59 PNG features from the thesis, one-hot encode the text columns and
   reduce them with PCA (90% of the variance).
 
-## 3. Clustering
+### Clustering
 
 K-Means with 10 clusters runs on the PNG features only. The labels are hidden from it
 and compared with the clusters afterwards. Each row gets a status:
@@ -33,7 +50,7 @@ and compared with the clusters afterwards. Each row gets a status:
 We fixed 10 clusters before the label check. Silhouette scores for 7 to 11 clusters
 are close (0.61 to 0.65), so 10 is a reasonable choice, not a uniquely best one.
 
-## 4. Results
+### Results
 
 - **OS:** 85 of 97 labels are consistent, 7 are suspicious and 5 cannot be judged.
   All 7 suspicious rows are Linux, which has only 8 devices and forms no cluster of
@@ -45,31 +62,40 @@ are close (0.61 to 0.65), so 10 is a reasonable choice, not a uniquely best one.
 
 Full results with all clusters and scores: **[RESULTS.md](RESULTS.md)**
 
-## Limitations
+### Limitations
 
 - Clustering supports or questions a label. It does not prove one.
 - The brands recovered from `else` also rely on self-reported model names.
 
-## Next step
+## Step 2: Pillar test
 
-Compare the reported Windows model names with the GPU and screen size recorded by
-the browser.
+We added 26 features in four groups ("pillars") to the 59 features from the thesis: P1
+metadata, P2 sub-pixel, P3 IDAT and zlib, P4 bytes after the end of the file. Each pillar is
+tested on four targets over 20 different splits.
 
-## Run
+- **P2** clearly helps `capture_type` (better in 20 of 20 splits).
+- **P3** clearly hurts `platform` (worse in 20 of 20 splits).
+- No other pillar gives a clear improvement.
 
-Tested with Python 3.13.
+The full test takes a few minutes. Other options:
 
-```
-pip install -r requirements.txt
-python main.py
-```
-
-Results are printed in the terminal and saved to `results/label_check.csv`.
-
-| File | Purpose |
+| Command | What it does |
 |---|---|
-| `preprocessing.py` | cleans the labels and prepares the 59 features |
-| `clustering.py` | runs K-Means and compares clusters with labels |
-| `main.py` | runs all steps and prints the results |
-| `RESULTS.md` | all results and the terminal output, explained |
-| `data/output_enhanced_re.csv` | feature table exported by the thesis pipeline |
+| `python pillar_test.py --splits 3` | quick check, does not replace the full results |
+| `python pillar_test.py --targets platform` | only one target |
+| `python pillar_test.py --images "..\data\data"` | extracts the 26 features from the PNG files first |
+
+## Files
+
+| File | Step | Purpose |
+|---|---|---|
+| `main.py` | 1 | runs the label validation |
+| `preprocessing.py` | 1 | cleans the labels and prepares the 59 features |
+| `clustering.py` | 1 | runs K-Means and compares clusters with labels |
+| `pillar_test.py` | 2 | runs the pillar test |
+| `pillar_features.py` | 2 | the 26 added features and how they are extracted |
+| `pillar_experiment.py` | 2 | feature sets, splits and scoring |
+| `data/output_enhanced_re.csv` | 1 | feature table exported by the thesis pipeline |
+| `data/pillar_features.csv` | 2 | the same table with the 26 added features |
+| `results/` | 1, 2 | output tables of both steps |
+| `thesis/` | 2 | unchanged evaluation and parser code from the thesis project |

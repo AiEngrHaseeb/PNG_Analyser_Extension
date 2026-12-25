@@ -3,3 +3,5 @@ __pycache__/
 .venv/
 .idea/
 .vscode/
+results/*_partial.csv
+results/pillar_features_extracted.csv
